@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new:*)",
+      "Bash(dotnet sln add:*)",
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet restore:*)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet --list-sdks:*)",
+      "Bash(dotnet add:*)",
+      "Bash(chmod:*)",
+      "Bash(dotnet clean:*)",
+      "Bash(find:*)",
+      "Bash(./scripts/start.sh:*)",
+      "Bash(docker:*)",
+      "Bash(docker-compose:*)",
+      "Bash(open:*)",
+      "Bash(for:*)",
+      "Bash(do docker ps)",
+      "Bash(/dev/null)",
+      "Bash(break)",
+      "Bash(echo:*)",
+      "Bash(done)",
+      "Bash(curl:*)",
+      "Bash(timeout 5s docker exec:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

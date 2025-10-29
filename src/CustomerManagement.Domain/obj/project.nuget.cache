@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "2DfjUPGwYA0=",
+  "success": true,
+  "projectFilePath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Domain/CustomerManagement.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/timoleson/.nuget/packages/microsoft.netcore.app.ref/8.0.21/microsoft.netcore.app.ref.8.0.21.nupkg.sha512",
+    "/Users/timoleson/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.21/microsoft.aspnetcore.app.ref.8.0.21.nupkg.sha512"
+  ],
+  "logs": []
+}

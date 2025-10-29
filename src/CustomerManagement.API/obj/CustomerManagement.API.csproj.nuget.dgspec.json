@@ -1,0 +1,337 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.API/CustomerManagement.API.csproj": {}
+  },
+  "projects": {
+    "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.API/CustomerManagement.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.API/CustomerManagement.API.csproj",
+        "projectName": "CustomerManagement.API",
+        "projectPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.API/CustomerManagement.API.csproj",
+        "packagesPath": "/Users/timoleson/.nuget/packages/",
+        "outputPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/timoleson/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Application/CustomerManagement.Application.csproj": {
+                "projectPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Application/CustomerManagement.Application.csproj"
+              },
+              "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Infrastructure/CustomerManagement.Infrastructure.csproj": {
+                "projectPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Infrastructure/CustomerManagement.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AspNetCore.HealthChecks.MongoDb": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.osx-arm64",
+              "version": "[8.0.21, 8.0.21]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Application/CustomerManagement.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Application/CustomerManagement.Application.csproj",
+        "projectName": "CustomerManagement.Application",
+        "projectPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Application/CustomerManagement.Application.csproj",
+        "packagesPath": "/Users/timoleson/.nuget/packages/",
+        "outputPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/timoleson/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Domain/CustomerManagement.Domain.csproj": {
+                "projectPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Domain/CustomerManagement.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Domain/CustomerManagement.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Domain/CustomerManagement.Domain.csproj",
+        "projectName": "CustomerManagement.Domain",
+        "projectPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Domain/CustomerManagement.Domain.csproj",
+        "packagesPath": "/Users/timoleson/.nuget/packages/",
+        "outputPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/timoleson/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Infrastructure/CustomerManagement.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Infrastructure/CustomerManagement.Infrastructure.csproj",
+        "projectName": "CustomerManagement.Infrastructure",
+        "projectPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Infrastructure/CustomerManagement.Infrastructure.csproj",
+        "packagesPath": "/Users/timoleson/.nuget/packages/",
+        "outputPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/timoleson/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Application/CustomerManagement.Application.csproj": {
+                "projectPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Application/CustomerManagement.Application.csproj"
+              },
+              "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Domain/CustomerManagement.Domain.csproj": {
+                "projectPath": "/Users/timoleson/source:repos:MinimalApi/src/CustomerManagement.Domain/CustomerManagement.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Confluent.Kafka": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "Microsoft.Extensions.Diagnostics.HealthChecks": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[2.28.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.21, 8.0.21]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
